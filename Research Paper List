@@ -6,11 +6,13 @@ January 2024
 DOI:10.1109/NNICE61279.2024.10499018
 Conference: 2024 4th International Conference on Neural Networks, Information and Communication (NNICE)
 
+
 2. Particle Swarm Optimization
 https://www.researchgate.net/publication/228643144_Particle_swarm_optimization_algorithm_applied_to_scheduling_problems
 Particle swarm optimization algorithm applied to scheduling problems
 March 2009ScienceAsia 35(1):89
 DOI:10.2306/scienceasia1513-1874.2009.35.089
+
 
 3. Ant Colony Optimization
 https://www.researchgate.net/publication/351497638_Ant_colony_optimization_for_traveling_salesman_problem_based_on_parameters_optimization
@@ -18,11 +20,13 @@ Ant colony optimization for traveling salesman problem based on parameters optim
 May 2021Applied Soft Computing 107(2):107439
 DOI:10.1016/j.asoc.2021.107439
 
+
 4. Cuckoo Search Algorithm
 https://www.researchgate.net/publication/330189884_Cuckoo_Search_Algorithm_for_Satellite_Communication_Link_Budget_Optimization
 Cuckoo Search Algorithm for Satellite Communication Link Budget Optimization
 July 2019International Journal of Innovative Technology and Exploring Engineering 8(9):553-555
 DOI:10.35940/ijitee.G5932.078919
+
 
 5. Grey Wolf Optimization
 https://www.worldscientific.com/doi/epdf/10.1142/S0219622025500087
@@ -30,8 +34,16 @@ Developing a Grey Wolf Optimization-Based Gray Box Model for Cash Flow Forecasti
 https://doi.org/10.1142/S0219622025500087
 International Journal of Information Technology & Decision Making 2025 24:05, 1435-1458 10.1142/S0219622025500087
 
+
 6. Parallel Cellular Algorithm
 https://www.sciencedirect.com/science/article/pii/S1877750319302169?utm_source=chatgpt.com
 A better understanding on traffic light scheduling: New cellular GAs and new in-depth analysis of solutions
 March 2020Journal of Computational Science 41:101085
 DOI:10.1016/j.jocs.2020.101085
+
+
+7. Gene Expression Algorithms
+https://www.researchgate.net/publication/224330705_Efficient_Evolution_of_Accurate_Classification_Rules_Using_a_Combination_of_Gene_Expression_Programming_and_Clonal_Selection
+Efficient Evolution of Accurate Classification Rules Using a Combination of Gene Expression Programming and Clonal Selection
+January 2009IEEE Transactions on Evolutionary Computation 12(6):662-678
+DOI:10.1109/TEVC.2008.920673
